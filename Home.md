@@ -1,1 +1,1 @@
-Welcome to the generator-ghost wiki! BY: MOHAMMED ISRAIL
+Welcome to the generator-ghost wiki!
